@@ -3,7 +3,7 @@
    2) recebe as notificações push (tarefas e pendências)
    Rede primeiro: com internet sempre carrega a versão nova; o cache só entra quando está offline. */
 
-const CACHE = "gramar-hub-v4";
+const CACHE = "gramar-hub-v5";
 const LIBS = ["cdn.jsdelivr.net", "cdnjs.cloudflare.com", "fonts.googleapis.com", "fonts.gstatic.com"];
 
 self.addEventListener("install", (e) => {
